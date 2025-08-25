@@ -1,8 +1,8 @@
-# Espacio Viña – Deco & Hogar
+# Espacio Vina – Deco & Hogar
 
 **Sitio web y tienda online de decoración y muebles a medida**
 
-Bienvenido/a al repositorio del sitio web de **Espacio Viña**, un proyecto enfocado en:
+Bienvenido/a al repositorio del sitio web de **Espacio Vina**, un proyecto enfocado en:
 
 - Selección cuidada de productos para el hogar: acolchados, mantas, almohadones, organizadores, vajilla, aromatizadores, lámparas, muebles a medida y más.
 - Servicios de diseño y fabricación de muebles personalizados, junto con asesoramiento en decoración de interiores, tanto online como presencial. 
