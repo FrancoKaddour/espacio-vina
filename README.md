@@ -20,21 +20,3 @@ Bienvenido/a al repositorio del sitio web de **Espacio Vina**, un proyecto enfoc
 
 ---
 
-/espaciovina-website
-├── public/
-│ └── index.html
-├── src/
-│ ├── components/
-│ │ ├── Header.jsx
-│ │ ├── Footer.jsx
-│ │ ├── ProductCard.jsx
-│ │ └── NewsletterForm.jsx
-│ ├── pages/
-│ │ ├── Home.jsx
-│ │ ├── Products.jsx
-│ │ └── Nosotros.jsx
-│ └── styles/
-│ └── main.css
-├── README.md
-└── package.json
-
