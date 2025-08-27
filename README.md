@@ -8,7 +8,7 @@
 
 ## 📱 Project Preview
 
-![Espacio Vina Preview](./LINKEDIN FOTO.png)
+![Espacio Vina Preview](./LINKEDINFOTO.png)
 
 *Responsive design showcase across mobile, tablet, and desktop devices*
 
