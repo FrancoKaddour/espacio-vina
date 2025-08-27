@@ -1,22 +1,60 @@
-# Espacio Vina – Deco & Hogar
+# 🏠 Espacio Vina - Home Decor & Custom Furniture Website
 
-**Sitio web y tienda online de decoración y muebles a medida**
+> Comprehensive e-commerce platform specializing in home decoration and custom furniture, offering curated products and interior design services.
 
-Bienvenido/a al repositorio del sitio web de **Espacio Vina**, un proyecto enfocado en:
+[![Live Website](https://img.shields.io/badge/Live-Website-brightgreen)](https://espaciovina.com)
+[![Responsive Design](https://img.shields.io/badge/Design-Responsive-blue)](https://espaciovina.com)
+[![Custom Furniture](https://img.shields.io/badge/Service-Custom%20Furniture-orange)](https://espaciovina.com)
 
-- Selección cuidada de productos para el hogar: acolchados, mantas, almohadones, organizadores, vajilla, aromatizadores, lámparas, muebles a medida y más.
-- Servicios de diseño y fabricación de muebles personalizados, junto con asesoramiento en decoración de interiores, tanto online como presencial. 
-- Envíos a todo el país, con posibilidad de retirar en showroom en Villa Ballester (con cita previa)
-- Experiencia de compra con atención al cliente, calidad garantizada y opciones de pago y envío flexibles. 
+## 📱 Project Preview
+
+![Espacio Vina Preview](./assets/espacio-vina-preview.png)
+
+*Responsive design showcase across mobile, tablet, and desktop devices*
+
+## 🎨 Project Overview
+
+Espacio Vina is a full-featured e-commerce platform specializing in home decoration and custom furniture solutions. The website combines an extensive product catalog with personalized interior design services, creating a complete home styling experience for customers across Argentina.
+
+## ✨ Key Features
+
+### Product Catalog
+- **Curated Home Collection**: Quilts, blankets, cushions, organizers, tableware, aromatherapy, lamps, and custom furniture
+- **Category Organization**: Intuitive product categorization for easy browsing
+- **Featured Sections**: "Best Sellers", "New In!", "Renovate", "Home & Deco", "Furniture"
+- **Product Showcase**: High-quality imagery and detailed product descriptions
+
+### Services
+- **Custom Furniture Design**: Personalized furniture creation and manufacturing
+- **Interior Design Consultation**: Professional decorating advice (online and in-person)
+- **Showroom Experience**: Physical location in Villa Ballester (by appointment)
+- **Nationwide Shipping**: Delivery throughout Argentina
+
+### User Experience
+- **Responsive Design**: Seamless experience across all devices
+- **Intuitive Navigation**: Organized menu structure and optimized user flow
+- **Newsletter Integration**: Subscription system for exclusive promotions
+- **Customer Support**: Dedicated attention and guaranteed quality
+
+## 🚀 Technical Features
+
+### Frontend Excellence
+- **Responsive Design**: Mobile-first approach ensuring perfect display on all devices
+- **Intuitive UX**: User-centered design with optimized navigation flow
+- **Performance Optimized**: Fast loading times and smooth interactions
+- **SEO Friendly**: Optimized for search engine visibility
+
+### E-commerce Functionality
+- **Product Management**: Comprehensive catalog system
+- **Shopping Cart**: Dynamic cart with real-time updates
+- **Order Management**: Complete order tracking system
+
+### Customer Engagement
+- **Newsletter System**: Automated email marketing for promotions
+- **Social Integration**: Connected social media presence
 
 ---
 
-##  Características del Sitio
+**Transforming houses into homes, one carefully curated piece at a time.** 🏡
 
-- **Catálogo de productos** organizado por categorías: acolchados, alfombras, manteles, tazas, jarras, organizadores, etc.
-- **Secciones destacadas**: “Lo más vendido”, “New In!”, “Renovate”, “Deco y Hogar”, “Muebles” para inspirar y guiar al cliente.
-- **Newsletter** para suscripciones y acceso a promociones exclusivas.
-- **Diseño responsive** y navegación intuitiva con menú organizado y experiencia de usuario optimizada. (basado en estructura real del sitio)
-
----
-
+*Crafted with attention to detail for Espacio Vina*
